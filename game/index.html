@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BotArena — replayable sealed-bid duels</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🤖 BOT<span>ARENA</span></h1>
+  <p>Sealed-bid delivery orders · 30 orders · 24 capacity · cost 3/unit · lowest valid bid wins · seat 0 wins ties · played twice, seats swapped</p>
+  <nav id="tabs">
+    <button data-screen="arena" class="on">⚔ Arena</button>
+    <button data-screen="replay">⏪ Replay</button>
+    <button data-screen="league">🏆 Leaderboard</button>
+    <button data-screen="compare">🔀 Version compare</button>
+    <button data-screen="dev">🛠 Developer</button>
+  </nav>
+</header>
+<main id="app"></main>
+<footer>Deterministic: same seed + same bots = identical duel log, every time. No network, no build step.</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
